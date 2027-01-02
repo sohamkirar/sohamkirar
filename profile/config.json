@@ -1,0 +1,21 @@
+{
+  "username": "sohamkirar",
+  "name": "SOHAM",
+  "role": "B.Tech CSE (AI & ML) Student",
+  "location": "India",
+  "accent": "#ef4444",
+  "bio": [
+    "B.Tech Computer Science and Engineering student",
+    "at Galgotias University (AI & ML).",
+    "Building and documenting software projects.",
+    "Public work and repository details are shown below."
+  ],
+  "stack": ["Java", "C++", "Python", "JavaScript", "HTML", "CSS", "SQL", "Git", "GitHub", "Maven", "JSP", "Servlets"],
+  "projects": [
+    {"repo":"EventSphere","description":"Online event management web application.","tags":["Java","Servlets","JSP"]},
+    {"repo":"ak-developer-hub","description":"Personal developer portfolio website.","tags":["HTML","CSS","JavaScript"]}
+  ],
+  "links": {
+    "github": "https://github.com/sohamkirar"
+  }
+}

@@ -1,27 +1,17 @@
-# Soham Kirar
+<div align="center">
 
-**Computer Science Undergraduate | Software Development**
+<picture><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header.svg"><img src="./profile/cards/header.svg" alt="Soham — contribution-square profile header" width="100%"></picture>
 
-Computer Science student at Galgotias University, pursuing B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning).
+<picture><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about.svg"><img src="./profile/cards/about.svg" alt="About Soham" width="100%"></picture>
 
-Interested in software development, backend engineering, web technologies and building practical applications.
+<picture><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack.svg"><img src="./profile/cards/stack.svg" alt="Technologies" width="100%"></picture>
 
-### Technical Skills
-- **Languages:** Java, C++, Python, JavaScript
-- **Web:** HTML, CSS, JavaScript
-- **Backend:** Java Servlets, JSP, JDBC
-- **Database:** MySQL, PostgreSQL
-- **Tools:** Git, GitHub, VS Code
+<table><tr><td width="50%"><img src="./profile/cards/stats.svg" alt="GitHub statistics" width="100%"></td><td width="50%"><img src="./profile/cards/languages.svg" alt="Language distribution" width="100%"></td></tr><tr><td colspan="2"><img src="./profile/cards/streak.svg" alt="Contribution calendar" width="100%"></td></tr></table>
 
-### Projects
-- **EventSphere** – Java-based online event management system.
-- **SchoolFeeManagement** – School fee management application.
-- **GU-Taskify** – Student productivity and resource platform.
-- **Samay OS** – Personal scheduling application.
+<picture><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects.svg"><img src="./profile/cards/projects.svg" alt="Projects" width="100%"></picture>
 
-### Areas of Interest
-- Software Engineering
-- Backend Development
-- Artificial Intelligence
-- Full-Stack Development
-- Database Systems
+<picture><source media="(prefers-color-scheme: light)" srcset="./profile/cards/links.svg"><img src="./profile/cards/links.svg" alt="Links" width="100%"></picture>
+
+<img src="./profile/cards/footer.svg" alt="Everything up-to-date" width="100%">
+
+</div>
